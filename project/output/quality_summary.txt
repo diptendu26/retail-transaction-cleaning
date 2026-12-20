@@ -1,0 +1,8 @@
+input_rows            : 525
+exact_duplicates      : 25
+quarantined           : 17  {'missing_unit_price': 8, 'invalid_date': 10}
+accepted (clean CSV)  : 483
+reconciliation        : 525 = 483 + 25 + 17 -> OK
+categories normalised : 8
+returned (accepted)   : 39 (revenue left blank)
+non-returned revenue  : 699,180.00

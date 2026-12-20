@@ -1,0 +1,24 @@
+input_rows            : 11
+exact_duplicates      : 1
+quarantined           : 8  {'invalid_date': 2, 'invalid_quantity': 2, 'invalid_unit_price': 2, 'invalid_returned_flag': 1, 'invalid_order_id': 1}
+accepted (clean CSV)  : 2
+reconciliation        : 11 = 2 + 1 + 8 -> OK
+categories normalised : 1
+returned (accepted)   : 0 (revenue left blank)
+non-returned revenue  : 250.00
+
+QUARANTINE:
+order_id                reason
+ORD-9002          invalid_date
+ORD-9003      invalid_quantity
+ORD-9004      invalid_quantity
+ORD-9005    invalid_unit_price
+ORD-9006    invalid_unit_price
+ORD-9007          invalid_date
+ORD-9008 invalid_returned_flag
+   BAD-1      invalid_order_id
+
+CLEAN:
+order_id       date region category quantity unit_price unit_cost returned revenue
+ORD-9001 2026-01-05  North     Home        2        100        60        0  200.00
+ORD-9010 2026-01-05  North   Office        1         50        20        0   50.00

@@ -1,0 +1,9 @@
+_src_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,reason
+3,ORD-9002,2026-02-30,North,Home,2,100,60,0,invalid_date
+4,ORD-9003,2026-01-05,North,Home,-3,100,60,0,invalid_quantity
+5,ORD-9004,2026-01-05,North,Home,2.5,100,60,0,invalid_quantity
+6,ORD-9005,2026-01-05,North,Home,2,0,60,0,invalid_unit_price
+7,ORD-9006,2026-01-05,North,Home,2,abc,60,0,invalid_unit_price
+8,ORD-9007,05/01/2026,North,Home,2,100,60,0,invalid_date
+9,ORD-9008,2026-01-05,North,Home,2,100,60,2,invalid_returned_flag
+10,BAD-1,2026-01-05,North,Home,2,100,60,0,invalid_order_id

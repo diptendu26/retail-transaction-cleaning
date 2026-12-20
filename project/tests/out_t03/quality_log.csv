@@ -1,0 +1,11 @@
+source_line,order_id,action,detail,raw_value
+3,ORD-9002,quarantined,invalid_date,2026-02-30
+4,ORD-9003,quarantined,invalid_quantity,
+5,ORD-9004,quarantined,invalid_quantity,
+6,ORD-9005,quarantined,invalid_unit_price,
+7,ORD-9006,quarantined,invalid_unit_price,
+8,ORD-9007,quarantined,invalid_date,05/01/2026
+9,ORD-9008,quarantined,invalid_returned_flag,
+10,BAD-1,quarantined,invalid_order_id,
+11,ORD-9001,duplicate_exact,removed (first copy kept),
+12,ORD-9010,category_normalised,' office ' -> 'Office',

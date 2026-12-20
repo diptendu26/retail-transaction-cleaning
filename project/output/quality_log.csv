@@ -1,0 +1,51 @@
+source_line,order_id,action,detail,raw_value
+6,ORD-0164,category_normalised,'home ' -> 'Home',
+38,ORD-0149,quarantined,missing_unit_price,
+61,ORD-0004,duplicate_exact,removed (first copy kept),
+70,ORD-0141,category_normalised,'home ' -> 'Home',
+78,ORD-0018,quarantined,invalid_date,invalid-date
+85,ORD-0137,quarantined,invalid_date,invalid-date
+90,ORD-0002,quarantined,missing_unit_price,
+103,ORD-0065,quarantined,missing_unit_price,
+113,ORD-0154,quarantined,invalid_date,invalid-date
+123,ORD-0069,quarantined,invalid_date,invalid-date
+135,ORD-0001,quarantined,invalid_date,invalid-date
+138,ORD-0013,duplicate_exact,removed (first copy kept),
+139,ORD-0002,duplicate_exact,removed (first copy kept),
+147,ORD-0035,quarantined,invalid_date,invalid-date
+165,ORD-0118,category_normalised,'office ' -> 'Office',
+189,ORD-0001,duplicate_exact,removed (first copy kept),
+200,ORD-0003,category_normalised,'electronics ' -> 'Electronics',
+205,ORD-0052,quarantined,invalid_date,invalid-date
+208,ORD-0003,duplicate_exact,removed (first copy kept),
+220,ORD-0044,quarantined,missing_unit_price,
+229,ORD-0007,duplicate_exact,removed (first copy kept),
+235,ORD-0016,duplicate_exact,removed (first copy kept),
+241,ORD-0024,duplicate_exact,removed (first copy kept),
+258,ORD-0086,quarantined,invalid_date;missing_unit_price,invalid-date
+277,ORD-0011,duplicate_exact,removed (first copy kept),
+315,ORD-0012,duplicate_exact,removed (first copy kept),
+317,ORD-0009,duplicate_exact,removed (first copy kept),
+320,ORD-0026,category_normalised,'accessories ' -> 'Accessories',
+329,ORD-0008,duplicate_exact,removed (first copy kept),
+354,ORD-0103,quarantined,invalid_date,invalid-date
+357,ORD-0019,duplicate_exact,removed (first copy kept),
+371,ORD-0128,quarantined,missing_unit_price,
+381,ORD-0049,category_normalised,'home ' -> 'Home',
+384,ORD-0018,duplicate_exact,removed (first copy kept),
+392,ORD-0107,quarantined,missing_unit_price,
+398,ORD-0072,category_normalised,'home ' -> 'Home',
+401,ORD-0022,duplicate_exact,removed (first copy kept),
+402,ORD-0021,duplicate_exact,removed (first copy kept),
+409,ORD-0120,quarantined,invalid_date,invalid-date
+432,ORD-0006,duplicate_exact,removed (first copy kept),
+446,ORD-0023,quarantined,missing_unit_price,
+453,ORD-0025,duplicate_exact,removed (first copy kept),
+465,ORD-0005,duplicate_exact,removed (first copy kept),
+467,ORD-0014,duplicate_exact,removed (first copy kept),
+469,ORD-0023,duplicate_exact,removed (first copy kept),
+472,ORD-0010,duplicate_exact,removed (first copy kept),
+480,ORD-0020,duplicate_exact,removed (first copy kept),
+496,ORD-0095,category_normalised,'home ' -> 'Home',
+503,ORD-0015,duplicate_exact,removed (first copy kept),
+525,ORD-0017,duplicate_exact,removed (first copy kept),

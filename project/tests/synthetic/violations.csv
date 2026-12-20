@@ -1,0 +1,12 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-9001,2026-01-05,North,Home,2,100,60,0
+ORD-9002,2026-02-30,North,Home,2,100,60,0
+ORD-9003,2026-01-05,North,Home,-3,100,60,0
+ORD-9004,2026-01-05,North,Home,2.5,100,60,0
+ORD-9005,2026-01-05,North,Home,2,0,60,0
+ORD-9006,2026-01-05,North,Home,2,abc,60,0
+ORD-9007,05/01/2026,North,Home,2,100,60,0
+ORD-9008,2026-01-05,North,Home,2,100,60,2
+BAD-1,2026-01-05,North,Home,2,100,60,0
+ORD-9001,2026-01-05,North,Home,2,100,60,0
+ORD-9010,2026-01-05,North, office ,1,50,20,0

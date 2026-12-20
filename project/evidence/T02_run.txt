@@ -1,0 +1,3 @@
+[missing] exit=2 :: ERROR: input file not found: tests/synthetic/does_not_exist.csv
+[empty] exit=2 :: ERROR: input file is empty (0 bytes)
+[header_only] exit=2 :: ERROR: input has a header but no data rows
